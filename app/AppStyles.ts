@@ -1,6 +1,14 @@
 import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
+  container: {
+    backgroundColor: "#fff",
+    alignItems: "center",
+    justifyContent: "center",
+    padding: 5,
+    display: "flex",
+  },
+
   scrollContainer: {
     padding: 16,
   },
@@ -12,7 +20,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     elevation: 4,
     backgroundColor: "#ffffff",
-},
+  },
 
   cardContent: {
     flexDirection: "row",
@@ -33,7 +41,7 @@ const styles = StyleSheet.create({
     color: "#000000",
   },
   emailText: {
-    color:"#6e6e6e"
+    color: "#6e6e6e",
   },
 });
 
